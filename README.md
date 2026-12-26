@@ -8,7 +8,7 @@ Modern agricultural data spans multiple spatial scales, from ground-level close-
 
 ## Links
 
-- **Paper**: <https://arxiv.org/html/2603.14342v2>
+- **Paper**: <https://arxiv.org/html/2603.14342v3>
 - **Code**: <https://github.com/Jrookie2005/AgroOmni>
 - **Dataset**: <https://huggingface.co/datasets/AgroOmni/AgroOmni>
 - **Model (SFT)**: <https://huggingface.co/AgroOmni/AgroNVILA-SFT>
